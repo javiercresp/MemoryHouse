@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: eebe50a84f4359e418b572e61e38a7e5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 373950
+  packageName: First Person Controller - Controlador Primera Persona - 48A 00 FPC CPP
+  packageVersion: 1.0.1
+  assetPath: Assets/48A-00-FPC_CPP/Configs/Terror - ES.json
+  uploadId: 1036098
